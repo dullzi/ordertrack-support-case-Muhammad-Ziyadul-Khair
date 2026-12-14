@@ -63,13 +63,11 @@ Studi kasus penanganan 6 tiket bersamaan oleh **L1 Support (On-Site)** pada hari
 | 4 | **#105** Bekasi | Harga SKU-992 beda dengan katalog | Detailnya belum diketahui; bisa jadi ada masalah di database/server atau data tidak sinkron/cache setelah v2.4, dan bisa memengaruhi nilai order. Update aplikasi saja belum menyelesaikannya |
 
 ### P3: Ditangani L1 dan dipantau
-| Urutan | Tiket | Masalah | Tindakan |
-|---|---|---|---|
-| 5 | **#101** ASM | Minta akun Admin via WhatsApp tanpa persetujuan | **Ditahan/ditolak**, arahkan ke pengajuan resmi |
-| 6 | **#106 (bagian A)** Medan | Invalid Session / Token Expired | Clear cache (hard refresh jika lewat browser), login ulang, pantau |
-| 7 | **#104** Semarang | Email reset tidak masuk | Informasikan domain pengirim baru, pantau; eskalasi ke L2 jika belum berhasil |
-
-> Catatan: #101 tetap P3, tetapi dibalas lebih awal agar pengirim sempat mengurus persetujuan.
+| Urutan | Tiket | Masalah | Alasan singkat | Tindakan |
+|---|---|---|---|---|
+| 5 | **#101** ASM | Minta akun Admin via WhatsApp tanpa persetujuan | Permintaan layanan (bukan gangguan sistem) yang melanggar SOP/Digital Compliance; tetap P3 namun dibalas lebih awal di urutan 5 agar ASM segera mengajukan tiket resmi dan mengurus persetujuan System Owner sebelum meeting jam 10:00 | **Ditolak**, arahkan ke pengajuan resmi |
+| 6 | **#106 (bagian A)** Medan | Invalid Session / Token Expired | Kemungkinan efek perubahan *session* v2.4; masih ada *workaround* yang bisa ditangani L1 | Clear cache (hard refresh jika lewat browser), login ulang, pantau |
+| 7 | **#104** Semarang | Email reset tidak masuk | Kemungkinan karena pergantian domain pengirim email reset di v2.4 (masuk Spam atau terblokir sistem email) | Informasikan domain pengirim baru, pantau; eskalasi ke L2 jika belum berhasil |
 
 ---
 
